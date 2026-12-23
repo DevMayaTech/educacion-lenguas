@@ -1,0 +1,33 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 800 520" role="img" aria-labelledby="title description">
+  <title id="title">Delfín rosado</title>
+  <desc id="description">Ilustración de un delfín rosado nadando en agua azul clara.</desc>
+  <defs>
+    <linearGradient id="water" x1="0" y1="0" x2="1" y2="1">
+      <stop offset="0" stop-color="#e8f8fc"/>
+      <stop offset="1" stop-color="#bdebf4"/>
+    </linearGradient>
+    <linearGradient id="dolphin" x1="0" y1="0" x2="0.9" y2="1">
+      <stop offset="0" stop-color="#ffb5c5"/>
+      <stop offset="1" stop-color="#ef7297"/>
+    </linearGradient>
+  </defs>
+  <rect width="800" height="520" rx="32" fill="url(#water)"/>
+  <path d="M0 420c130-35 235-17 355 2s252 33 445-17v115H0z" fill="#8ed8e8" opacity=".55"/>
+  <g fill="none" stroke="#fff" stroke-linecap="round" stroke-width="8" opacity=".8">
+    <path d="M119 174c20-17 40-17 60 0"/>
+    <path d="M650 155c16-13 32-13 48 0"/>
+    <path d="M682 196c11-9 22-9 33 0"/>
+  </g>
+  <g fill="#fff" opacity=".75">
+    <circle cx="225" cy="150" r="8"/><circle cx="242" cy="128" r="5"/>
+    <circle cx="571" cy="183" r="7"/><circle cx="590" cy="164" r="4"/>
+  </g>
+  <path d="M188 283c-31-13-55-33-83-56 10 29 24 54 46 72-22 16-37 38-46 65 31-19 55-35 86-47z" fill="#f18aa5"/>
+  <path d="M174 306c45-53 121-87 217-86 73 1 124 25 178 43 42 14 75-1 131-31-20 24-37 45-64 57 29 1 58 11 80 26-41 13-79 16-116 4-49 37-107 57-173 58-99 1-190-26-253-71z" fill="url(#dolphin)"/>
+  <path d="M414 222c14-30 35-51 67-66-12 25-11 47 7 76-25-7-49-10-74-10z" fill="#ed7896"/>
+  <path d="M430 344c-26 20-49 45-67 73 39-7 72-24 101-53-11-7-22-13-34-20z" fill="#ed7896"/>
+  <path d="M300 349c62 22 133 25 196 8-47 34-109 45-169 29-20-5-38-13-55-22z" fill="#ffd2dc" opacity=".8"/>
+  <circle cx="622" cy="280" r="7" fill="#71334a"/>
+  <path d="M631 297c19 7 37 8 55 5" fill="none" stroke="#a94769" stroke-linecap="round" stroke-width="4"/>
+  <path d="M134 425c74-18 126-17 193-4m102 10c76 13 145 12 213-5" fill="none" stroke="#fff" stroke-linecap="round" stroke-width="7" opacity=".75"/>
+</svg>
